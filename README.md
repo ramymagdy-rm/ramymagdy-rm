@@ -2,7 +2,7 @@
 # 💫 About:
 🔭 Currently working on: Mobility and health projects. My goal is to make lives safer, easier, and more convenient<br>
 🤝 Looking to collaborate with: Innovative teams creating sustainable automated solutions. Long-term, to make cool robots and mobile apps<br>
-🌱 Currently improving: ROS 2, Rust, portable cross-platform FW<br>
+🌱 Currently improving: ROS 2, Rust, portable cross-platform FW, motor control<br>
 💡 Ask me about: Mechatronics engineering, IOT, embedded systems, firmware development<br>
 
 ## 🚀 Projects (mostly needed them at some point):
